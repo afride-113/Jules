@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-emerald: #064e3b;
+  --color-gold: #d4af37;
+  --color-cream: #fffbeb;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-emerald);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}

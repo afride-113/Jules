@@ -1,0 +1,4 @@
+/* Base styles only */
+.premium-gradient {
+  background: linear-gradient(135deg, #064e3b 0%, #065f46 100%);
+}
